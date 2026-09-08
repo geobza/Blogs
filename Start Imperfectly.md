@@ -1,5 +1,6 @@
+# Start Imperfectly
 
-**Introduction**
+## **Introduction**
 
 Have you ever wanted to try something new, but didn't know how, what's the optimal route, the best choice, the most efficient optimal super-duper-ultimate-soul-crushing method (*buzzword, buzzword, buzzword*)? Not a cop-out, I swear, but it's social media.
 
@@ -9,7 +10,7 @@ In other words, when needing to begin a hard task, we often want to find the rou
 1. The inevitable hard part is finding it within you to even start to do your task. or;
 2. The hard part is finding the "best", "most optimal", "efficient" way to do this task.
 
-**Realization**
+## **Realization**
 
 For my readers with cooked spans: curb your dopamine addiction and stop pursuing perfection in any interests you have, and just start somewhere. Your cheap and easy dopamine will come from just starting that interesting thing you want to start, but don't know where to.
 
@@ -23,5 +24,5 @@ It's funny how with a hobby of mine like Airsoft, I was able to start without my
 
 To my reader, when it comes to your dreams, passions, interests, or whatever it may be, just start. Learn through my wasted time (*or yours*), that it is often better to start imperfectly, without the plan from A to Z, or to be the most strategic in your choices. When you find yourself in cases like these, I want to tell you that **progress will always beat perfection, and starting will always beat waiting.** So, get that Arduino starter kit, get that ESP32 microcontroller; have fun and start with low expectations, and worry about the specifics as needed later on. If I did it, you sure as hell can.
 
-**References**
+## **References**
 Chen, Yuhan & Li, Mingming & Guo, Fu & Wang, Xue-shuang. (2022). The effect of short-form video addiction on users' attention. Behaviour and Information Technology. 10.1080/0144929X.2022.2151512. 
