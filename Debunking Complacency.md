@@ -6,3 +6,8 @@ I recall when I served as an executive member of my university's cybersecurity c
 
 Over time, I've heard many different arguments for why people want to justify having lack of digital literacy, or treating their own online privacy with defeatism. In this blog I will go over these arguments and my objections toward these arguments.
 
+Claim: "Why should I care?"
+
+Claim: "I dont have anything to hide, so why does it even matter?"
+
+
